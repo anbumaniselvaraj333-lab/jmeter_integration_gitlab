@@ -1,0 +1,1317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="clientservices.googleapis.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT clientservices.googleapis.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="clients2.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT clients2.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="www.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT www.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="safebrowsingohttpgateway.googleapis.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT safebrowsingohttpgateway.googleapis.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="www.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT www.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="accounts.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT accounts.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="www.google.com:443" rc="" rm="An established connection was aborted by the software in your host machine&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1767" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT www.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="accounts.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT accounts.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="clients2.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT clients2.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="android.clients.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT android.clients.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="teams.microsoft.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT teams.microsoft.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="statics.teams.cdn.office.net:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT statics.teams.cdn.office.net:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="accounts.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT accounts.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="www.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT www.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="clients2.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT clients2.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="optimizationguide-pa.googleapis.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT optimizationguide-pa.googleapis.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="www.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT www.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="accounts.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT accounts.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="clients2.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT clients2.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<httpSample t="236" it="0" lt="0" ct="38" ts="1765864117281" s="true" lb="Launch/generate_204-39" rc="204" rm="No Content" tn="" dt="" de="" by="146" sby="319" sc="1" ec="0" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String">HTTP/1.1 204 No Content
+Content-Length: 0
+Cross-Origin-Resource-Policy: cross-origin
+Date: Tue, 16 Dec 2025 05:48:37 GMT
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Accept-Language: en-US,en;q=0.9
+Host: connectivitycheck.gstatic.com
+Cache-Control: no-cache
+Pragma: no-cache
+Accept-Encoding: gzip, deflate
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>http://connectivitycheck.gstatic.com/generate_204</java.net.URL>
+</httpSample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="www.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT www.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<httpSample t="511" it="0" lt="508" ct="117" ts="1765864123739" s="true" lb="Launch/-40" rc="200" rm="OK" tn="" dt="text" de="UTF-8" by="2308" sby="684" sc="1" ec="0" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+x-powered-by: PHP/7.4.30
+cache-control: no-cache, private
+vary: Accept-Encoding
+content-type: text/html; charset=UTF-8
+x-cloud-trace-context: 10b6223d197129d96dacd1913583f22b
+date: Tue, 16 Dec 2025 05:48:44 GMT
+server: Google Frontend
+Connection: close
+Transfer-Encoding: chunked
+content-encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Site: none
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Google Chrome&quot;;v=&quot;143&quot;, &quot;Chromium&quot;;v=&quot;143&quot;, &quot;Not A(Brand&quot;;v=&quot;24&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: blazedemo.com
+Upgrade-Insecure-Requests: 1
+Cache-Control: max-age=0
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;title&gt; BlazeDemo&lt;/title&gt;
+    &lt;meta name=&quot;description&quot; content=&quot;BlazeMeter demo app&quot;&gt;
+    &lt;meta name=&quot;sage&quot; content=&quot;flights app&quot;&gt;
+
+    &lt;script src=&quot;http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;/assets/bootstrap.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;/assets/bootstrap-table.js&quot;&gt;&lt;/script&gt;
+    &lt;link href=&quot;/assets/bootstrap.min.css&quot; rel=&quot;stylesheet&quot; media=&quot;screen&quot;&gt;
+    &lt;link href=&quot;/assets/bootstrap-table.css&quot; rel=&quot;stylesheet&quot; media=&quot;screen&quot;&gt;
+    &lt;style type=&quot;text/css&quot;&gt;
+        body {
+            background: #f5f5f5);
+        }
+
+        .hero-unit {
+            background-color: #fff;
+        }
+
+        .center {
+            display: block;
+            margin: 0 auto;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+        &lt;div class=&quot;navbar navbar-inverse&quot;&gt;
+        &lt;div class=&quot;navbar-inner&quot;&gt;
+            &lt;div class=&quot;container&quot;&gt;
+                &lt;a class=&quot;btn btn-navbar&quot; data-toggle=&quot;collapse&quot; data-target=&quot;.nav-collapse&quot;&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                &lt;/a&gt;
+                &lt;a class=&quot;brand&quot; href=&quot;index.php&quot;&gt;Travel The World&lt;/a&gt;
+                &lt;a class=&quot;brand&quot; href=&quot;home&quot;&gt;home&lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;jumbotron&quot;&gt;
+        &lt;div class=&quot;container&quot;&gt;
+            &lt;h1&gt;Welcome to the Simple Travel Agency!&lt;/h1&gt;
+            &lt;p&gt;The is a sample site you can test with BlazeMeter! &lt;/p&gt;
+            &lt;p&gt;Check out our &lt;a href=&quot;vacation.html&quot;&gt;destination of the week! The Beach!&lt;/a&gt;&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;div class=&quot;container&quot;&gt;
+        &lt;h2&gt;Choose your departure city:&lt;/h2&gt;
+    &lt;form action=&quot;reserve.php&quot; method=&quot;post&quot;&gt;
+        &lt;select name=&quot;fromPort&quot; class=&quot;form-inline&quot;&gt;
+            &lt;option value=&quot;Paris&quot;&gt;Paris&lt;/option&gt;
+            &lt;option value=&quot;Philadelphia&quot;&gt;Philadelphia&lt;/option&gt;
+            &lt;option value=&quot;Boston&quot;&gt;Boston&lt;/option&gt;
+            &lt;option value=&quot;Portland&quot;&gt;Portland&lt;/option&gt;
+            &lt;option value=&quot;San Diego&quot;&gt;San Diego&lt;/option&gt;
+            &lt;option value=&quot;Mexico City&quot;&gt;Mexico City&lt;/option&gt;
+            &lt;option value=&quot;São Paolo&quot;&gt;São Paolo&lt;/option&gt;
+        &lt;/select&gt;
+        &lt;p&gt;
+        &lt;h2&gt;Choose your destination city:&lt;/h2&gt;
+        &lt;select name=&quot;toPort&quot; class=&quot;form-inline&quot;&gt;
+            &lt;option value=&quot;Buenos Aires&quot;&gt;Buenos Aires&lt;/option&gt;
+            &lt;option value=&quot;Rome&quot;&gt;Rome&lt;/option&gt;
+            &lt;option value=&quot;London&quot;&gt;London&lt;/option&gt;
+            &lt;option value=&quot;Berlin&quot;&gt;Berlin&lt;/option&gt;
+            &lt;option value=&quot;New York&quot;&gt;New York&lt;/option&gt;
+            &lt;option value=&quot;Dublin&quot;&gt;Dublin&lt;/option&gt;
+            &lt;option value=&quot;Cairo&quot;&gt;Cairo&lt;/option&gt;
+        &lt;/select&gt;
+        &lt;p&gt;&lt;/p&gt;
+        &lt;div class=&quot;container&quot;&gt;
+            &lt;input type=&quot;submit&quot; class=&quot;btn btn-primary&quot; value=&quot;Find Flights&quot;/&gt;
+        &lt;/div&gt;
+    &lt;/form&gt;
+&lt;/div&gt;
+
+&lt;!-- ProdPerfect script: last thing before the body closes --&gt;
+&lt;script&gt;
+!function(name,path,ctx){
+    var latest,prev=name!==&apos;Keen&apos;&amp;&amp;window.Keen?window.Keen:false;ctx[name]=ctx[name]||{ready:function(fn){var h=document.getElementsByTagName(&apos;head&apos;)[0],s=document.createElement(&apos;script&apos;),w=window,loaded;s.onload=s.onreadystatechange=function(){if((s.readyState&amp;&amp;!(/^c|loade/.test(s.readyState)))||loaded){return}s.onload=s.onreadystatechange=null;loaded=1;latest=w.Keen;if(prev){w.Keen=prev}else{try{delete w.Keen}catch(e){w.Keen=void 0}}ctx[name]=latest;ctx[name].ready(fn)};s.async=1;s.src=path;h.appendChild(s)}}
+  }(&apos;ProdPerfectKeen&apos;,&apos;https://blazemeter.trackinglibrary.prodperfect.com/keen-tracking.min.js&apos;,this);
+
+  ProdPerfectKeen.ready(function () {
+    var client = new ProdPerfectKeen({
+      projectId: &quot;lXviifSA1NskA4wsG9N6WoWg&quot;,
+      writeKey: &quot;8RWMCGFX4X0IRY1GHWDM3HM5WDSJF9LP62BSDULOL3XK7WAIFGDB7EU526O1A0UPLH1S8SJP320LUXJKCHLJX1822GU1KFE80CNW6PXVZ83IOO6LJ731EN164IFVUFMC8DOGYP2MXHN47WGVB192F2PTQRQXCF95OJWAKGOH9S69DZAI5OPJW8QSPDE6LQQ9&quot;,
+      requestType: &quot;beacon&quot;,
+      host: &quot;blazemeter.datapipe.prodperfect.com/v1&quot;,
+    });
+    client.extendEvents({
+      visitor: {
+        user_id: null,
+      },
+    });
+
+    var options = {
+      ignoreDisabledFormFields: false,
+      recordClicks: true,
+      recordFormSubmits: true,
+      recordInputChanges: true,
+      recordPageViews: true,
+      recordPageUnloads: true,
+      recordScrollState: true,
+    };
+    client.initAutoTracking(options);
+  });
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="www.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT www.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazemeter.trackinglibrary.prodperfect.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazemeter.trackinglibrary.prodperfect.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="android.clients.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT android.clients.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="clients2.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT clients2.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="teams.microsoft.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT teams.microsoft.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="statics.teams.cdn.office.net:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT statics.teams.cdn.office.net:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="accounts.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT accounts.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<httpSample t="408" it="0" lt="406" ct="59" ts="1765864139617" s="true" lb="ChoosePlace/reserve.php-46" rc="200" rm="OK" tn="" dt="text" de="UTF-8" by="2280" sby="865" sc="1" ec="0" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+x-powered-by: PHP/7.4.30
+cache-control: no-cache, private
+vary: Accept-Encoding
+content-type: text/html; charset=UTF-8
+x-cloud-trace-context: ca1eabb76844b5f057bcf507909a1150
+date: Tue, 16 Dec 2025 05:48:59 GMT
+server: Google Frontend
+Connection: close
+Transfer-Encoding: chunked
+content-encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://blazedemo.com/
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Origin: https://blazedemo.com
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Google Chrome&quot;;v=&quot;143&quot;, &quot;Chromium&quot;;v=&quot;143&quot;, &quot;Not A(Brand&quot;;v=&quot;24&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: blazedemo.com
+Upgrade-Insecure-Requests: 1
+Content-Type: application/x-www-form-urlencoded
+Cache-Control: max-age=0
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+Content-Length: 29
+</requestHeader>
+  <responseData class="java.lang.String">&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;title&gt;BlazeDemo - reserve&lt;/title&gt;
+    &lt;meta name=&quot;description&quot; content=&quot;BlazeMeter demo app&quot;&gt;
+    &lt;meta name=&quot;sage&quot; content=&quot;flights app&quot;&gt;
+
+    &lt;script src=&quot;http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;/assets/bootstrap.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;/assets/bootstrap-table.js&quot;&gt;&lt;/script&gt;
+    &lt;link href=&quot;/assets/bootstrap.min.css&quot; rel=&quot;stylesheet&quot; media=&quot;screen&quot;&gt;
+    &lt;link href=&quot;/assets/bootstrap-table.css&quot; rel=&quot;stylesheet&quot; media=&quot;screen&quot;&gt;
+    &lt;style type=&quot;text/css&quot;&gt;
+        body {
+            background: #f5f5f5);
+        }
+
+        .hero-unit {
+            background-color: #fff;
+        }
+
+        .center {
+            display: block;
+            margin: 0 auto;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class=&quot;navbar navbar-inverse&quot;&gt;
+        &lt;div class=&quot;navbar-inner&quot;&gt;
+            &lt;div class=&quot;container&quot;&gt;
+                &lt;a class=&quot;btn btn-navbar&quot; data-toggle=&quot;collapse&quot; data-target=&quot;.nav-collapse&quot;&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                &lt;/a&gt;
+                &lt;a class=&quot;brand&quot; href=&quot;index.php&quot;&gt;Travel The World&lt;/a&gt;
+                &lt;a class=&quot;brand&quot; href=&quot;home&quot;&gt;home&lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;div class=&quot;container&quot;&gt;
+    
+        &lt;h3&gt;Flights from Boston to London: &lt;/h3&gt;
+    &lt;table class=&quot;table&quot;&gt;
+        &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Choose&lt;/th&gt;
+            &lt;th&gt;Flight #&lt;/th&gt;
+            &lt;th&gt;Airline&lt;/th&gt;
+            &lt;th&gt;Departs: Boston&lt;/th&gt;
+            &lt;th&gt;Arrives: London&lt;/th&gt;
+            &lt;th&gt;Price&lt;/th&gt;
+        &lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;form name=&quot;VA43&quot; method=&quot;post&quot; action=&quot;purchase.php&quot;&gt;
+                &lt;td&gt;&lt;input type=&quot;submit&quot; class=&quot;btn btn-small&quot; value=&quot;Choose This Flight&quot;&gt;&lt;/td&gt;
+                &lt;td&gt;43&lt;/td&gt;
+                &lt;td&gt;Virgin America&lt;/td&gt;
+                &lt;td&gt;1:43 AM&lt;/td&gt;
+                &lt;td&gt;9:45 PM&lt;/td&gt;
+                &lt;td&gt;$472.56&lt;/td&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;43&quot; name=&quot;flight&quot;&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;472.56&quot; name=&quot;price&quot;&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;Virgin America&quot; name=&quot;airline&quot;&gt;
+                &lt;input type=&quot;hidden&quot; name=&quot;fromPort&quot; value=&quot;Boston&quot;/&gt;
+                &lt;input type=&quot;hidden&quot; name=&quot;toPort&quot; value=&quot;London&quot;/&gt;
+            &lt;/form&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;form name=&quot;UA234&quot; method=&quot;post&quot; action=&quot;purchase.php&quot;&gt;
+                &lt;td&gt;&lt;input type=&quot;submit&quot; class=&quot;btn btn-small&quot; value=&quot;Choose This Flight&quot;&gt;&lt;/td&gt;
+                &lt;td&gt;234&lt;/td&gt;
+                &lt;td&gt;United Airlines&lt;/td&gt;
+                &lt;td&gt;7:43 AM&lt;/td&gt;
+                &lt;td&gt;10:45 PM&lt;/td&gt;
+                &lt;td&gt;$432.98&lt;/td&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;234&quot; name=&quot;flight&quot;&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;432.98&quot; name=&quot;price&quot;&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;United Airlines&quot; name=&quot;airline&quot;&gt;
+                &lt;input type=&quot;hidden&quot; name=&quot;fromPort&quot; value=&quot;Boston&quot;/&gt;
+                &lt;input type=&quot;hidden&quot; name=&quot;toPort&quot; value=&quot;London&quot;/&gt;
+            &lt;/form&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;form name=&quot;AL969&quot; method=&quot;post&quot; action=&quot;purchase.php&quot;&gt;
+                &lt;td&gt;&lt;input type=&quot;submit&quot; class=&quot;btn btn-small&quot; value=&quot;Choose This Flight&quot;&gt;&lt;/td&gt;
+                &lt;td&gt;9696&lt;/td&gt;
+                &lt;td&gt;Aer Lingus&lt;/td&gt;
+                &lt;td&gt;5:27 AM&lt;/td&gt;
+                &lt;td&gt;8:22 PM&lt;/td&gt;
+                &lt;td&gt;$200.98&lt;/td&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;9696&quot; name=&quot;flight&quot;&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;200.98&quot; name=&quot;price&quot;&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;Aer Lingus&quot; name=&quot;airline&quot;&gt;
+                &lt;input type=&quot;hidden&quot; name=&quot;fromPort&quot; value=&quot;Boston&quot;/&gt;
+                &lt;input type=&quot;hidden&quot; name=&quot;toPort&quot; value=&quot;London&quot;/&gt;
+            &lt;/form&gt;
+
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;form name=&quot;VA12&quot; method=&quot;post&quot; action=&quot;purchase.php&quot;&gt;
+                &lt;td&gt;&lt;input type=&quot;submit&quot; class=&quot;btn btn-small&quot; value=&quot;Choose This Flight&quot;&gt;&lt;/td&gt;
+                &lt;td&gt;12&lt;/td&gt;
+                &lt;td&gt;Virgin America&lt;/td&gt;
+                &lt;td&gt;11:23 AM&lt;/td&gt;
+                &lt;td&gt;1:45 PM&lt;/td&gt;
+                &lt;td&gt;$765.32&lt;/td&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;12&quot; name=&quot;flight&quot;&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;765.32&quot; name=&quot;price&quot;&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;Virgin America&quot; name=&quot;airline&quot;&gt;
+                &lt;input type=&quot;hidden&quot; name=&quot;fromPort&quot; value=&quot;Boston&quot;/&gt;
+                &lt;input type=&quot;hidden&quot; name=&quot;toPort&quot; value=&quot;London&quot;/&gt;
+            &lt;/form&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;form name=&quot;L4346&quot; method=&quot;post&quot; action=&quot;purchase.php&quot;&gt;
+                &lt;td&gt;&lt;input type=&quot;submit&quot; class=&quot;btn btn-small&quot; value=&quot;Choose This Flight&quot;&gt;&lt;/td&gt;
+                &lt;td&gt;4346&lt;/td&gt;
+                &lt;td&gt;Lufthansa&lt;/td&gt;
+                &lt;td&gt;1:45 AM&lt;/td&gt;
+                &lt;td&gt;8:34 PM&lt;/td&gt;
+                &lt;td&gt;$233.98&lt;/td&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;4346&quot; name=&quot;flight&quot;&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;233.98&quot; name=&quot;price&quot;&gt;
+                &lt;input type=&quot;hidden&quot; value=&quot;Lufthansa&quot; name=&quot;airline&quot;&gt;
+                &lt;input type=&quot;hidden&quot; name=&quot;fromPort&quot; value=&quot;Boston&quot;/&gt;
+                &lt;input type=&quot;hidden&quot; name=&quot;toPort&quot; value=&quot;London&quot;/&gt;
+            &lt;/form&gt;
+        &lt;/tr&gt;
+        &lt;/tbody&gt;
+    &lt;/table&gt;
+    &lt;input type=&quot;hidden&quot; name=&quot;fromPort&quot; value=&quot;Boston&quot;/&gt;
+    &lt;input type=&quot;hidden&quot; name=&quot;toPort&quot; value=&quot;London&quot;/&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- ProdPerfect script: last thing before the body closes --&gt;
+&lt;script&gt;
+!function(name,path,ctx){
+    var latest,prev=name!==&apos;Keen&apos;&amp;&amp;window.Keen?window.Keen:false;ctx[name]=ctx[name]||{ready:function(fn){var h=document.getElementsByTagName(&apos;head&apos;)[0],s=document.createElement(&apos;script&apos;),w=window,loaded;s.onload=s.onreadystatechange=function(){if((s.readyState&amp;&amp;!(/^c|loade/.test(s.readyState)))||loaded){return}s.onload=s.onreadystatechange=null;loaded=1;latest=w.Keen;if(prev){w.Keen=prev}else{try{delete w.Keen}catch(e){w.Keen=void 0}}ctx[name]=latest;ctx[name].ready(fn)};s.async=1;s.src=path;h.appendChild(s)}}
+  }(&apos;ProdPerfectKeen&apos;,&apos;https://blazemeter.trackinglibrary.prodperfect.com/keen-tracking.min.js&apos;,this);
+
+  ProdPerfectKeen.ready(function () {
+    var client = new ProdPerfectKeen({
+      projectId: &quot;lXviifSA1NskA4wsG9N6WoWg&quot;,
+      writeKey: &quot;8RWMCGFX4X0IRY1GHWDM3HM5WDSJF9LP62BSDULOL3XK7WAIFGDB7EU526O1A0UPLH1S8SJP320LUXJKCHLJX1822GU1KFE80CNW6PXVZ83IOO6LJ731EN164IFVUFMC8DOGYP2MXHN47WGVB192F2PTQRQXCF95OJWAKGOH9S69DZAI5OPJW8QSPDE6LQQ9&quot;,
+      requestType: &quot;beacon&quot;,
+      host: &quot;blazemeter.datapipe.prodperfect.com/v1&quot;,
+    });
+    client.extendEvents({
+      visitor: {
+        user_id: null,
+      },
+    });
+
+    var options = {
+      ignoreDisabledFormFields: false,
+      recordClicks: true,
+      recordFormSubmits: true,
+      recordInputChanges: true,
+      recordPageViews: true,
+      recordPageUnloads: true,
+      recordScrollState: true,
+    };
+    client.initAutoTracking(options);
+  });
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">fromPort=Boston&amp;toPort=London</queryString>
+  <java.net.URL>https://blazedemo.com/reserve.php</java.net.URL>
+</httpSample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="www.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT www.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazemeter.trackinglibrary.prodperfect.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazemeter.trackinglibrary.prodperfect.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<httpSample t="852" it="0" lt="851" ct="57" ts="1765864147873" s="true" lb="ChooseFlights/purchase.php-48" rc="200" rm="OK" tn="" dt="text" de="UTF-8" by="2654" sby="921" sc="1" ec="0" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+x-powered-by: PHP/7.4.30
+cache-control: no-cache, private
+vary: Accept-Encoding
+content-type: text/html; charset=UTF-8
+x-cloud-trace-context: 0799b980f255382b0c0fe3cca1667aed
+date: Tue, 16 Dec 2025 05:49:08 GMT
+server: Google Frontend
+Connection: close
+Transfer-Encoding: chunked
+content-encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://blazedemo.com/reserve.php
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Origin: https://blazedemo.com
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Google Chrome&quot;;v=&quot;143&quot;, &quot;Chromium&quot;;v=&quot;143&quot;, &quot;Not A(Brand&quot;;v=&quot;24&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: blazedemo.com
+Upgrade-Insecure-Requests: 1
+Content-Type: application/x-www-form-urlencoded
+Cache-Control: max-age=0
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+Content-Length: 73
+</requestHeader>
+  <responseData class="java.lang.String">&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;title&gt;BlazeDemo Purchase&lt;/title&gt;
+    &lt;meta name=&quot;description&quot; content=&quot;BlazeMeter demo app&quot;&gt;
+    &lt;meta name=&quot;sage&quot; content=&quot;flights app&quot;&gt;
+
+    &lt;script src=&quot;http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;/assets/bootstrap.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;/assets/bootstrap-table.js&quot;&gt;&lt;/script&gt;
+    &lt;link href=&quot;/assets/bootstrap.min.css&quot; rel=&quot;stylesheet&quot; media=&quot;screen&quot;&gt;
+    &lt;link href=&quot;/assets/bootstrap-table.css&quot; rel=&quot;stylesheet&quot; media=&quot;screen&quot;&gt;
+    &lt;style type=&quot;text/css&quot;&gt;
+        body {
+            background: #f5f5f5);
+        }
+
+        .hero-unit {
+            background-color: #fff;
+        }
+
+        .center {
+            display: block;
+            margin: 0 auto;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class=&quot;navbar navbar-inverse&quot;&gt;
+        &lt;div class=&quot;navbar-inner&quot;&gt;
+            &lt;div class=&quot;container&quot;&gt;
+                &lt;a class=&quot;btn btn-navbar&quot; data-toggle=&quot;collapse&quot; data-target=&quot;.nav-collapse&quot;&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                &lt;/a&gt;
+                &lt;a class=&quot;brand&quot; href=&quot;index.php&quot;&gt;Travel The World&lt;/a&gt;
+                &lt;a class=&quot;brand&quot; href=&quot;home&quot;&gt;home&lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;div class=&quot;container&quot;&gt;
+            &lt;h2&gt;Your flight from TLV to SFO has been reserved.&lt;/h2&gt;
+    &lt;p&gt;Airline: United&lt;/p&gt;
+    &lt;p&gt;Flight Number: UA954&lt;/p&gt;
+    &lt;p&gt;Price: 400&lt;/p&gt;
+    &lt;p&gt;Arbitrary Fees and Taxes: 514.76&lt;/p&gt;
+    &lt;hr&gt;&lt;/hr&gt;
+    &lt;p&gt;Total Cost: &lt;em&gt;914.76 &lt;/em&gt;&lt;/p&gt;
+    &lt;p&gt;Please submit the form below to purchase the flight.&lt;/p&gt;
+
+    &lt;form method=&quot;POST&quot; action=&quot;https://blazedemo.com/confirmation.php&quot; accept-charset=&quot;UTF-8&quot;&gt;&lt;input name=&quot;_token&quot; type=&quot;hidden&quot;&gt;
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;label class=&quot;control-label&quot; for=&quot;inputName&quot;&gt;Name&lt;/label&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;input id=&quot;inputName&quot; placeholder=&quot;First Last&quot; name=&quot;inputName&quot; type=&quot;text&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;label class=&quot;control-label&quot; for=&quot;address&quot;&gt;Address&lt;/label&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;input type=&quot;text&quot; name=&quot;address&quot; id=&quot;address&quot; placeholder=&quot;123 Main St.&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;label class=&quot;control-label&quot; for=&quot;city&quot;&gt;City&lt;/label&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;input type=&quot;text&quot; name=&quot;city&quot; id=&quot;city&quot; placeholder=&quot;Anytown&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;label class=&quot;control-label&quot; for=&quot;state&quot;&gt;State&lt;/label&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;input type=&quot;text&quot; name=&quot;state&quot; id=&quot;state&quot; placeholder=&quot;State&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;label class=&quot;control-label&quot; for=&quot;zipCode&quot;&gt;Zip Code&lt;/label&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;input type=&quot;text&quot; name=&quot;zipCode&quot; id=&quot;zipCode&quot; placeholder=&quot;12345&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;label class=&quot;control-label&quot; for=&quot;creditCardType&quot;&gt;Card Type&lt;/label&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;select class=&quot;form-inline&quot; name=&quot;cardType&quot; id=&quot;cardType&quot;&gt;
+                &lt;option value=&quot;visa&quot;&gt;Visa&lt;/option&gt;
+                &lt;option value=&quot;amex&quot;&gt;American Express&lt;/option&gt;
+                &lt;option value=&quot;dinersclub&quot;&gt;Diner&apos;s Club&lt;/option&gt;
+            &lt;/select&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;label class=&quot;control-label&quot; for=&quot;creditCardNumber&quot;&gt;Credit Card Number&lt;/label&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;input type=&quot;text&quot; id=&quot;creditCardNumber&quot; name=&quot;creditCardNumber&quot; placeholder=&quot;Credit Card Number&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;label class=&quot;control-label&quot; for=&quot;creditCardMonth&quot;&gt;Month&lt;/label&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;input type=&quot;text&quot; id=&quot;creditCardMonth&quot; name=&quot;creditCardMonth&quot; placeholder=&quot;Month&quot; value=&quot;11&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;label class=&quot;control-label&quot; for=&quot;creditCardYear&quot;&gt;Year&lt;/label&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;input type=&quot;text&quot; id=&quot;creditCardYear&quot; name=&quot;creditCardYear&quot; placeholder=&quot;Year&quot; value=&quot;2017&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;label class=&quot;control-label&quot; for=&quot;nameOnCard&quot;&gt;Name on Card&lt;/label&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;input type=&quot;text&quot; id=&quot;nameOnCard&quot; placeholder=&quot;John Smith&quot; name=&quot;nameOnCard&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+
+    &lt;div class=&quot;control-group&quot;&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;label class=&quot;checkbox&quot;&gt;
+                &lt;input type=&quot;checkbox&quot; name=&quot;rememberMe&quot; id=&quot;rememberMe&quot;&gt; Remember me
+            &lt;/label&gt;
+            &lt;input class=&quot;btn btn-primary&quot; type=&quot;submit&quot; value=&quot;Purchase Flight&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;/form&gt;
+    
+&lt;/div&gt;
+
+&lt;!-- ProdPerfect script: last thing before the body closes --&gt;
+&lt;script&gt;
+!function(name,path,ctx){
+    var latest,prev=name!==&apos;Keen&apos;&amp;&amp;window.Keen?window.Keen:false;ctx[name]=ctx[name]||{ready:function(fn){var h=document.getElementsByTagName(&apos;head&apos;)[0],s=document.createElement(&apos;script&apos;),w=window,loaded;s.onload=s.onreadystatechange=function(){if((s.readyState&amp;&amp;!(/^c|loade/.test(s.readyState)))||loaded){return}s.onload=s.onreadystatechange=null;loaded=1;latest=w.Keen;if(prev){w.Keen=prev}else{try{delete w.Keen}catch(e){w.Keen=void 0}}ctx[name]=latest;ctx[name].ready(fn)};s.async=1;s.src=path;h.appendChild(s)}}
+  }(&apos;ProdPerfectKeen&apos;,&apos;https://blazemeter.trackinglibrary.prodperfect.com/keen-tracking.min.js&apos;,this);
+
+  ProdPerfectKeen.ready(function () {
+    var client = new ProdPerfectKeen({
+      projectId: &quot;lXviifSA1NskA4wsG9N6WoWg&quot;,
+      writeKey: &quot;8RWMCGFX4X0IRY1GHWDM3HM5WDSJF9LP62BSDULOL3XK7WAIFGDB7EU526O1A0UPLH1S8SJP320LUXJKCHLJX1822GU1KFE80CNW6PXVZ83IOO6LJ731EN164IFVUFMC8DOGYP2MXHN47WGVB192F2PTQRQXCF95OJWAKGOH9S69DZAI5OPJW8QSPDE6LQQ9&quot;,
+      requestType: &quot;beacon&quot;,
+      host: &quot;blazemeter.datapipe.prodperfect.com/v1&quot;,
+    });
+    client.extendEvents({
+      visitor: {
+        user_id: null,
+      },
+    });
+
+    var options = {
+      ignoreDisabledFormFields: false,
+      recordClicks: true,
+      recordFormSubmits: true,
+      recordInputChanges: true,
+      recordPageViews: true,
+      recordPageUnloads: true,
+      recordScrollState: true,
+    };
+    client.initAutoTracking(options);
+  });
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">flight=9696&amp;price=200.98&amp;airline=Aer+Lingus&amp;fromPort=Boston&amp;toPort=London</queryString>
+  <java.net.URL>https://blazedemo.com/purchase.php</java.net.URL>
+</httpSample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazemeter.trackinglibrary.prodperfect.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazemeter.trackinglibrary.prodperfect.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="www.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT www.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="content-autofill.googleapis.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT content-autofill.googleapis.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="content-autofill.googleapis.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT content-autofill.googleapis.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="content-autofill.googleapis.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT content-autofill.googleapis.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="content-autofill.googleapis.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT content-autofill.googleapis.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="update.googleapis.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT update.googleapis.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<httpSample t="285" it="0" lt="285" ct="29" ts="1765864161488" s="true" lb="EnterTheDetails/service/update2/json?cup2key=15:ZCnL7bfi69sGgS_AOktpViLF3SG-KYvz---wi0PVocc&amp;cup2hreq=cfdc716c74a8ba406aa6d6ee4df81e24d183d0a6cf3426b76f9c54222f8d720c-50" rc="200" rm="OK" tn="" dt="text" de="utf-8" by="2036" sby="10583" sc="1" ec="0" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Content-Security-Policy: script-src &apos;report-sample&apos; &apos;none&apos;;report-uri https://csp.withgoogle.com/csp/clientupdate-aus/1
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: Mon, 01 Jan 1990 00:00:00 GMT
+Date: Tue, 16 Dec 2025 05:49:21 GMT
+X-Cup-Server-Proof: 304402207501639ec538c2ded0d2a3a2466377fcf251e8a796393c288ff3bcb3126d8e4c02205883b848a00bff0717a38b046b7d06e7cf29f66c9bc081efbc8d99679cfd41c7:cfdc716c74a8ba406aa6d6ee4df81e24d183d0a6cf3426b76f9c54222f8d720c
+ETag: W/&quot;304402207501639ec538c2ded0d2a3a2466377fcf251e8a796393c288ff3bcb3126d8e4c02205883b848a00bff0717a38b046b7d06e7cf29f66c9bc081efbc8d99679cfd41c7:cfdc716c74a8ba406aa6d6ee4df81e24d183d0a6cf3426b76f9c54222f8d720c&quot;
+Content-Type: application/json; charset=utf-8
+X-Daynum: 6923
+X-Daystart: 78561
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-XSS-Protection: 1; mode=block
+Server: GSE
+Connection: close
+Content-Length: 1039
+Content-Encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+X-Goog-Update-AppId: gcmjkmgdlgnkkcocmoeiminaijmmjnii,ihnlcenocehgdaegdmhbidjhnhdchfmm,obedbbhbpmojnkanicioggnmelmoomoc,neifaoindggfcjicffkgpmnlppeffabd,khaoiebndkojlmppeemjhbpbandiljpe,giekcmmlnklenlaomppkphknjmnnpneh,llkgjffcdpffmhiakmfcdcblohccpfmo,kiabhabjdbkjdpjbpigfodbdjmbglcoo,oimompecagnajdejgnnjijobebaeigek,niikhdgajlphfehepabhhblakbdgeefj,lmelglejhemejginpboagddgdfbepgmp,hfnkpimlhhgieaddgfemjhofmfblmnib,jflookgnkcckhobaglndicnbbgbonegd,ninodabcejpeglfjbkhdplaoglpcbffj,jamhcnnkihinmdlkakkaopbjbbcngflc,pmagihnlncbcefglppponlgakiphldeh,mcfjlbnicoclaecapilmleaelokfnijm,ldfkbgjbencjpgjfleiooeldhjdapggh,ojhpjlocmbogdgmfpkhlaaeamibhnphh,jflhchccmppkfebkiaminageehmchikm,ggkkehgbnfjpeggfpleeakpidbkibbmn,laoigpblnllgcgjnjnllmfolckpjlhki,bjbcblmdcnggnibecjikpoljcgkbgphl,hajigopbbjhghbfimgkfmpenfkclmohk,efniojlnjndmcbiieegkicadnoecjjef,eeigpngbgcognadeebkilcpcaedhellh,gonpemdgkjcecdgbnaabipppbmgfggbe
+X-Goog-Update-Updater: chrome-143.0.7499.42
+Host: update.googleapis.com
+X-Goog-Update-Interactivity: bg
+Content-Type: application/json
+Accept-Encoding: gzip, deflate
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+Content-Length: 9165
+</requestHeader>
+  <responseData class="java.lang.String">)]}&apos;
+{&quot;response&quot;:{&quot;server&quot;:&quot;prod&quot;,&quot;protocol&quot;:&quot;4.0&quot;,&quot;daystart&quot;:{&quot;elapsed_seconds&quot;:78561,&quot;elapsed_days&quot;:6923},&quot;apps&quot;:[{&quot;appid&quot;:&quot;gcmjkmgdlgnkkcocmoeiminaijmmjnii&quot;,&quot;cohort&quot;:&quot;1:bm1:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Stable&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;ihnlcenocehgdaegdmhbidjhnhdchfmm&quot;,&quot;cohort&quot;:&quot;1::&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;obedbbhbpmojnkanicioggnmelmoomoc&quot;,&quot;cohort&quot;:&quot;1:s6f:3cr3@0.025&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;neifaoindggfcjicffkgpmnlppeffabd&quot;,&quot;cohort&quot;:&quot;1:1299:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;khaoiebndkojlmppeemjhbpbandiljpe&quot;,&quot;cohort&quot;:&quot;1:cux:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;giekcmmlnklenlaomppkphknjmnnpneh&quot;,&quot;cohort&quot;:&quot;1:j5l:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;llkgjffcdpffmhiakmfcdcblohccpfmo&quot;,&quot;cohort&quot;:&quot;1::&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;_esbAllowlist&quot;:&quot;true&quot;,&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;kiabhabjdbkjdpjbpigfodbdjmbglcoo&quot;,&quot;cohort&quot;:&quot;1:v3l:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;oimompecagnajdejgnnjijobebaeigek&quot;,&quot;cohort&quot;:&quot;1:3cjr:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;niikhdgajlphfehepabhhblakbdgeefj&quot;,&quot;cohort&quot;:&quot;1:1uh3:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto Main Cohort.&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;lmelglejhemejginpboagddgdfbepgmp&quot;,&quot;cohort&quot;:&quot;1:lwl:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;hfnkpimlhhgieaddgfemjhofmfblmnib&quot;,&quot;cohort&quot;:&quot;1:287f:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto full&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;jflookgnkcckhobaglndicnbbgbonegd&quot;,&quot;cohort&quot;:&quot;1:s7x:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;ninodabcejpeglfjbkhdplaoglpcbffj&quot;,&quot;status&quot;:&quot;error-unknownApplication&quot;},{&quot;appid&quot;:&quot;jamhcnnkihinmdlkakkaopbjbbcngflc&quot;,&quot;cohort&quot;:&quot;1:wvr:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;pmagihnlncbcefglppponlgakiphldeh&quot;,&quot;cohort&quot;:&quot;1:2ntr:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;General Release&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;mcfjlbnicoclaecapilmleaelokfnijm&quot;,&quot;cohort&quot;:&quot;1:2ql3:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Initial upload&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;ldfkbgjbencjpgjfleiooeldhjdapggh&quot;,&quot;cohort&quot;:&quot;1:2v8l:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;ojhpjlocmbogdgmfpkhlaaeamibhnphh&quot;,&quot;cohort&quot;:&quot;1:w0x:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;All users&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;jflhchccmppkfebkiaminageehmchikm&quot;,&quot;cohort&quot;:&quot;1:26yf:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Stable&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;ggkkehgbnfjpeggfpleeakpidbkibbmn&quot;,&quot;cohort&quot;:&quot;1:ut9/1a0f:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;M108 and Above&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;laoigpblnllgcgjnjnllmfolckpjlhki&quot;,&quot;cohort&quot;:&quot;1:10zr:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;bjbcblmdcnggnibecjikpoljcgkbgphl&quot;,&quot;cohort&quot;:&quot;1:2t4f:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Stable&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;hajigopbbjhghbfimgkfmpenfkclmohk&quot;,&quot;cohort&quot;:&quot;1:2tdl:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Stable&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;efniojlnjndmcbiieegkicadnoecjjef&quot;,&quot;cohort&quot;:&quot;1:18ql:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto Stage3&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;eeigpngbgcognadeebkilcpcaedhellh&quot;,&quot;cohort&quot;:&quot;1:w59:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}},{&quot;appid&quot;:&quot;gonpemdgkjcecdgbnaabipppbmgfggbe&quot;,&quot;cohort&quot;:&quot;1:z1x:&quot;,&quot;status&quot;:&quot;ok&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;ping&quot;:{&quot;status&quot;:&quot;ok&quot;},&quot;updatecheck&quot;:{&quot;status&quot;:&quot;noupdate&quot;}}]}}</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">{&quot;request&quot;:{&quot;@os&quot;:&quot;win&quot;,&quot;@updater&quot;:&quot;chrome&quot;,&quot;acceptformat&quot;:&quot;crx3,download,puff,run,xz,zucc&quot;,&quot;apps&quot;:[{&quot;appid&quot;:&quot;gcmjkmgdlgnkkcocmoeiminaijmmjnii&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;ed43e732234cc8b79a137be0a0aab8f72b37ae6ca51caf1292986edbf618c1d1&quot;}],&quot;cohort&quot;:&quot;1:bm1:&quot;,&quot;cohortname&quot;:&quot;Stable&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{be68162d-5306-423c-be14-d6ad9bf862b3}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;9.64.0&quot;},{&quot;appid&quot;:&quot;ihnlcenocehgdaegdmhbidjhnhdchfmm&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1::&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{8299c3b4-a150-4ac5-9d68-1ed6e19b4bbb}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;0.0.0.0&quot;},{&quot;accept_locale&quot;:&quot;ENUS500000&quot;,&quot;appid&quot;:&quot;obedbbhbpmojnkanicioggnmelmoomoc&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1:s6f:3cr3@0.025&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{161e9421-cbaf-4020-a726-46055195a71b}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;20251024.824731831.14&quot;},{&quot;appid&quot;:&quot;neifaoindggfcjicffkgpmnlppeffabd&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1:1299:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{19f94ecd-9e6e-4212-b2f4-5b447935d279}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;1.0.2738.0&quot;},{&quot;appid&quot;:&quot;khaoiebndkojlmppeemjhbpbandiljpe&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;03c55f4f45c2a62c467f5bcf7e3fbee31e9ec27abeccefed06adc927cdf52968&quot;}],&quot;cohort&quot;:&quot;1:cux:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{256be519-77d1-47ea-9b4c-9f30036814dc}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;144.0.7512.1&quot;},{&quot;appid&quot;:&quot;giekcmmlnklenlaomppkphknjmnnpneh&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1:j5l:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{fb401029-f66c-4309-b9f9-163bf404ffc2}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;7&quot;},{&quot;appid&quot;:&quot;llkgjffcdpffmhiakmfcdcblohccpfmo&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1::&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{d56e30be-71db-4d13-beb1-e7e5955b3c84}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;1.0.0.19&quot;},{&quot;appid&quot;:&quot;kiabhabjdbkjdpjbpigfodbdjmbglcoo&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;caf22da361a099ee7f504cfd6018872cff61e16946d0a5a57fb07c529bfa8072&quot;}],&quot;cohort&quot;:&quot;1:v3l:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6887,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{ab8fa8fe-42d3-4dd5-b3ad-21452c2c4aac}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;2025.9.29.1&quot;},{&quot;appid&quot;:&quot;oimompecagnajdejgnnjijobebaeigek&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1:3cjr:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{0a847438-580d-458d-8138-a4255779bf36}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;4.10.2934.0&quot;},{&quot;appid&quot;:&quot;niikhdgajlphfehepabhhblakbdgeefj&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1:1uh3:&quot;,&quot;cohortname&quot;:&quot;Auto Main Cohort.&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6887,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{cb32812c-4cb1-4646-9fd1-2f021ac268fb}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;2025.7.18.0&quot;},{&quot;appid&quot;:&quot;lmelglejhemejginpboagddgdfbepgmp&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;59bf72d875d70f17786cbe97db86d223cac6f0778ad8a8a05dd8f193a8910252&quot;}],&quot;cohort&quot;:&quot;1:lwl:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{2f11045a-bc4a-4528-ab80-e97e499437cb}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;588&quot;},{&quot;appid&quot;:&quot;hfnkpimlhhgieaddgfemjhofmfblmnib&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;8a25421955dd9dbc950f6d803dd6977bd4d44c353e7024cbdee3c1a246494765&quot;}],&quot;cohort&quot;:&quot;1:287f:&quot;,&quot;cohortname&quot;:&quot;Auto full&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{4b7c2ec5-dcf9-4a21-86c3-e5a07c8a179c}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;10218&quot;},{&quot;appid&quot;:&quot;jflookgnkcckhobaglndicnbbgbonegd&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;220f906777a5ca8a28c0d7bb742912805fb6f93b262abc897f372213fc9841ef&quot;}],&quot;cohort&quot;:&quot;1:s7x:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{c5af4269-96e4-4b0f-a658-116b9aec348a}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;3088&quot;},{&quot;appid&quot;:&quot;ninodabcejpeglfjbkhdplaoglpcbffj&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6916,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{c8b75b73-2d92-4f0c-890d-d136da4ebf3e}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;0.0.0.0&quot;},{&quot;appid&quot;:&quot;jamhcnnkihinmdlkakkaopbjbbcngflc&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1:wvr:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{286eede9-f044-4e9c-b2da-dfcb56924ba3}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;120.0.6050.0&quot;},{&quot;appid&quot;:&quot;pmagihnlncbcefglppponlgakiphldeh&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;53cf0a62db37790f84c9d436e4b5a9073bd770c308ee297e20efbadc28249d43&quot;}],&quot;cohort&quot;:&quot;1:2ntr:&quot;,&quot;cohortname&quot;:&quot;General Release&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6887,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{f6d58287-6486-4955-b746-498d1e862a1a}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;2024.10.17.0&quot;},{&quot;appid&quot;:&quot;mcfjlbnicoclaecapilmleaelokfnijm&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;a3dacd50f7c50b03c69ac3a5a24967e55f59b6596e295d33f3c76a12211fd389&quot;}],&quot;cohort&quot;:&quot;1:2ql3:&quot;,&quot;cohortname&quot;:&quot;Initial upload&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6887,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{fdfa6f56-a3fe-4330-b69b-99df9aa5620e}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;2024.11.26.0&quot;},{&quot;appid&quot;:&quot;ldfkbgjbencjpgjfleiooeldhjdapggh&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;38582b0c9b1c6d2f052dc20f30201c30698f3c6a4f3da4567991bf5629b1fa94&quot;}],&quot;cohort&quot;:&quot;1:2v8l:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6887,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{bfdc3b7c-3ece-4ab6-b1fc-88dec3d3a281}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;2025.8.19.0&quot;},{&quot;appid&quot;:&quot;ojhpjlocmbogdgmfpkhlaaeamibhnphh&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1:w0x:&quot;,&quot;cohortname&quot;:&quot;All users&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{60df5d21-c4bc-49af-abe0-d110c8e7631c}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;3&quot;},{&quot;appid&quot;:&quot;jflhchccmppkfebkiaminageehmchikm&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;4a06cfbce6f26c81ec6cba52e84985c0111183e0b06a953b14992b4511bb78af&quot;}],&quot;cohort&quot;:&quot;1:26yf:&quot;,&quot;cohortname&quot;:&quot;Stable&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6887,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{b6c3fb89-a932-47b7-94b3-ec7274e6bc4b}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;2025.10.7.1&quot;},{&quot;appid&quot;:&quot;ggkkehgbnfjpeggfpleeakpidbkibbmn&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;39fcdbc63361a5a14673702a5d4253499011c3a890061768ae08aa4a7030053b&quot;}],&quot;cohort&quot;:&quot;1:ut9/1a0f:&quot;,&quot;cohortname&quot;:&quot;M108 and Above&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{43fc47ae-02c6-43af-af64-d73b979afb5e}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;2025.12.15.121&quot;},{&quot;appid&quot;:&quot;laoigpblnllgcgjnjnllmfolckpjlhki&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1:10zr:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{9c29c920-90d3-4a9c-af57-3f9274eab998}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;1.0.7.1744928549&quot;},{&quot;appid&quot;:&quot;bjbcblmdcnggnibecjikpoljcgkbgphl&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;9d42e9a423abaad24665c97036f5833b322738038c28ab0625a825f588345a03&quot;}],&quot;cohort&quot;:&quot;1:2t4f:&quot;,&quot;cohortname&quot;:&quot;Stable&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6887,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{ad2455b1-a59b-4fc3-bed8-23c1097484fe}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;20251124.1&quot;},{&quot;appid&quot;:&quot;hajigopbbjhghbfimgkfmpenfkclmohk&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;abd93867c038d4d17c101ace2226d7e21303d984d7097271392bae6be478495b&quot;}],&quot;cohort&quot;:&quot;1:2tdl:&quot;,&quot;cohortname&quot;:&quot;Stable&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6887,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{4dee38df-d2ff-4c0b-a356-9e41af4fa60c}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;4&quot;},{&quot;appid&quot;:&quot;efniojlnjndmcbiieegkicadnoecjjef&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cached_items&quot;:[{&quot;sha256&quot;:&quot;c277da3c149e665ca279e0403fcfff8690800ed206f21dbb889c1e5532c7a297&quot;}],&quot;cohort&quot;:&quot;1:18ql:&quot;,&quot;cohortname&quot;:&quot;Auto Stage3&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{59d4e9c9-a019-46e7-adb0-6aa041a72691}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;1522&quot;},{&quot;appid&quot;:&quot;eeigpngbgcognadeebkilcpcaedhellh&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1:w59:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{b0872672-5692-44f8-9c89-8cbb21209c9a}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;2025.6.13.84507&quot;},{&quot;appid&quot;:&quot;gonpemdgkjcecdgbnaabipppbmgfggbe&quot;,&quot;brand&quot;:&quot;GCEA&quot;,&quot;cohort&quot;:&quot;1:z1x:&quot;,&quot;cohortname&quot;:&quot;Auto&quot;,&quot;enabled&quot;:true,&quot;installdate&quot;:6883,&quot;lang&quot;:&quot;en-US&quot;,&quot;ping&quot;:{&quot;ping_freshness&quot;:&quot;{8f2305c6-4223-4cde-84ac-d2e6b99290a7}&quot;,&quot;rd&quot;:6923},&quot;updatecheck&quot;:{},&quot;version&quot;:&quot;2025.7.24.0&quot;}],&quot;arch&quot;:&quot;x64&quot;,&quot;dedup&quot;:&quot;cr&quot;,&quot;domainjoined&quot;:true,&quot;hw&quot;:{&quot;avx&quot;:true,&quot;physmemory&quot;:8,&quot;sse&quot;:true,&quot;sse2&quot;:true,&quot;sse3&quot;:true,&quot;sse41&quot;:true,&quot;sse42&quot;:true,&quot;ssse3&quot;:true},&quot;ismachine&quot;:true,&quot;os&quot;:{&quot;arch&quot;:&quot;x86_64&quot;,&quot;platform&quot;:&quot;Windows&quot;,&quot;version&quot;:&quot;10.0.22631.6199&quot;},&quot;prodversion&quot;:&quot;143.0.7499.42&quot;,&quot;protocol&quot;:&quot;4.0&quot;,&quot;requestid&quot;:&quot;{1ab452eb-64f8-47a5-9dec-6278326fc32a}&quot;,&quot;sessionid&quot;:&quot;{86f20d54-aa52-4ad9-b5d4-adf1f64286c3}&quot;,&quot;updaters&quot;:{&quot;autoupdatecheckenabled&quot;:true,&quot;ismachine&quot;:true,&quot;lastchecked&quot;:0,&quot;laststarted&quot;:0,&quot;name&quot;:&quot;ChromiumUpdater&quot;,&quot;updatepolicy&quot;:1,&quot;version&quot;:&quot;144.0.7547.0&quot;},&quot;updaterversion&quot;:&quot;143.0.7499.42&quot;}}</queryString>
+  <java.net.URL>http://update.googleapis.com/service/update2/json?cup2key=15:ZCnL7bfi69sGgS_AOktpViLF3SG-KYvz---wi0PVocc&amp;cup2hreq=cfdc716c74a8ba406aa6d6ee4df81e24d183d0a6cf3426b76f9c54222f8d720c</java.net.URL>
+</httpSample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="safebrowsingohttpgateway.googleapis.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT safebrowsingohttpgateway.googleapis.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="content-autofill.googleapis.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT content-autofill.googleapis.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="clients2.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT clients2.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="teams.microsoft.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT teams.microsoft.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="statics.teams.cdn.office.net:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT statics.teams.cdn.office.net:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="android.clients.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT android.clients.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="eu-mobile.events.data.microsoft.com:443" rc="" rm="(bad_record_mac) Insufficient buffer remaining for AEAD cipher fragment (2). Needs to be more than or equal to IV size (8) + tag size (16)&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1698" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT eu-mobile.events.data.microsoft.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="teams.microsoft.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT teams.microsoft.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="statics.teams.cdn.office.net:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT statics.teams.cdn.office.net:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<httpSample t="412" it="0" lt="410" ct="58" ts="1765864203677" s="true" lb="EnterTheDetails/confirmation.php-51" rc="200" rm="OK" tn="" dt="text" de="UTF-8" by="2373" sby="1045" sc="1" ec="0" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+x-powered-by: PHP/7.4.30
+cache-control: no-cache, private
+vary: Accept-Encoding
+content-type: text/html; charset=UTF-8
+x-cloud-trace-context: cb2869c55353edc57f210cc25fa1d5a5
+date: Tue, 16 Dec 2025 05:50:03 GMT
+server: Google Frontend
+Connection: close
+Transfer-Encoding: chunked
+content-encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://blazedemo.com/purchase.php
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Origin: https://blazedemo.com
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Google Chrome&quot;;v=&quot;143&quot;, &quot;Chromium&quot;;v=&quot;143&quot;, &quot;Not A(Brand&quot;;v=&quot;24&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: blazedemo.com
+Upgrade-Insecure-Requests: 1
+Content-Type: application/x-www-form-urlencoded
+Cache-Control: max-age=0
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+Content-Length: 191
+</requestHeader>
+  <responseData class="java.lang.String">&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;title&gt;BlazeDemo Confirmation&lt;/title&gt;
+    &lt;meta name=&quot;description&quot; content=&quot;BlazeMeter demo app&quot;&gt;
+    &lt;meta name=&quot;sage&quot; content=&quot;flights app&quot;&gt;
+
+    &lt;script src=&quot;http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;/assets/bootstrap.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;/assets/bootstrap-table.js&quot;&gt;&lt;/script&gt;
+    &lt;link href=&quot;/assets/bootstrap.min.css&quot; rel=&quot;stylesheet&quot; media=&quot;screen&quot;&gt;
+    &lt;link href=&quot;/assets/bootstrap-table.css&quot; rel=&quot;stylesheet&quot; media=&quot;screen&quot;&gt;
+    &lt;style type=&quot;text/css&quot;&gt;
+        body {
+            background: #f5f5f5);
+        }
+
+        .hero-unit {
+            background-color: #fff;
+        }
+
+        .center {
+            display: block;
+            margin: 0 auto;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class=&quot;navbar navbar-inverse&quot;&gt;
+        &lt;div class=&quot;navbar-inner&quot;&gt;
+            &lt;div class=&quot;container&quot;&gt;
+                &lt;a class=&quot;btn btn-navbar&quot; data-toggle=&quot;collapse&quot; data-target=&quot;.nav-collapse&quot;&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                    &lt;span class=&quot;icon-bar&quot;&gt;&lt;/span&gt;
+                &lt;/a&gt;
+                &lt;a class=&quot;brand&quot; href=&quot;index.php&quot;&gt;Travel The World&lt;/a&gt;
+                &lt;a class=&quot;brand&quot; href=&quot;home&quot;&gt;home&lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;div class=&quot;container&quot;&gt;
+        &lt;div class=&quot;container hero-unit&quot;&gt;
+        &lt;h1&gt;Thank you for your purchase today!&lt;/h1&gt;
+        &lt;table class=&quot;table&quot;&gt;
+            &lt;thead&gt;
+            &lt;tr&gt;
+                &lt;th&gt;&amp;nbsp;&lt;/th&gt;
+                &lt;th&gt;&amp;nbsp;&lt;/th&gt;
+            &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                            &lt;tr&gt;
+                    &lt;td&gt;Id&lt;/td&gt;
+                    &lt;td&gt;1765864203535&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;Status&lt;/td&gt;
+                    &lt;td&gt;PendingCapture&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;Amount&lt;/td&gt;
+                    &lt;td&gt;555 USD&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;Card Number&lt;/td&gt;
+                    &lt;td&gt;xxxxxxxxxxxx1111&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;Expiration&lt;/td&gt;
+                    &lt;td&gt;11
+                        /2018&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;Auth Code&lt;/td&gt;
+                    &lt;td&gt;888888&lt;/td&gt;
+                &lt;/tr&gt;
+                                    &lt;tr&gt;
+                &lt;td&gt;Date&lt;/td&gt;
+                &lt;td&gt;Tue, 16 Dec 2025 05:50:03 +0000&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+        &lt;br/&gt;
+        &lt;pre&gt;
+{
+    &amp;quot;id&amp;quot;: &amp;quot;1765864203535&amp;quot;,
+    &amp;quot;status&amp;quot;: &amp;quot;PendingCapture&amp;quot;,
+    &amp;quot;amount&amp;quot;: &amp;quot;555&amp;quot;,
+    &amp;quot;currency&amp;quot;: &amp;quot;USD&amp;quot;,
+    &amp;quot;authCode&amp;quot;: &amp;quot;888888&amp;quot;,
+    &amp;quot;payment&amp;quot;: {
+        &amp;quot;cardNumber&amp;quot;: &amp;quot;xxxxxxxxxxxx1111&amp;quot;,
+        &amp;quot;cardExpirationMonth&amp;quot;: &amp;quot;11&amp;quot;,
+        &amp;quot;cardExpirationYear&amp;quot;: &amp;quot;2018&amp;quot;
+    },
+    &amp;quot;_links&amp;quot;: {
+        &amp;quot;self&amp;quot;: {
+            &amp;quot;href&amp;quot;: &amp;quot;https=&amp;gt;\/\/sandbox.api.visa.com\/cybersource\/payments\/v1\/authorizations\/1765864203535&amp;quot;,
+            &amp;quot;method&amp;quot;: &amp;quot;GET&amp;quot;
+        },
+        &amp;quot;capture&amp;quot;: [
+            {
+                &amp;quot;href&amp;quot;: &amp;quot;https=&amp;gt;\/\/sandbox.api.visa.com\/cybersource\/payments\/v1\/authorizations\/1765864203535\/captures&amp;quot;,
+                &amp;quot;method&amp;quot;: &amp;quot;POST&amp;quot;
+            }
+        ],
+        &amp;quot;reversal&amp;quot;: [
+            {
+                &amp;quot;href&amp;quot;: &amp;quot;https=&amp;gt;\/\/sandbox.api.visa.com\/cybersource\/payments\/v1\/authorizations\/1765864203535\/reversals&amp;quot;,
+                &amp;quot;method&amp;quot;: &amp;quot;POST&amp;quot;
+            }
+        ]
+    }
+}
+&lt;/pre&gt;
+        &lt;br/&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- ProdPerfect script: last thing before the body closes --&gt;
+&lt;script&gt;
+!function(name,path,ctx){
+    var latest,prev=name!==&apos;Keen&apos;&amp;&amp;window.Keen?window.Keen:false;ctx[name]=ctx[name]||{ready:function(fn){var h=document.getElementsByTagName(&apos;head&apos;)[0],s=document.createElement(&apos;script&apos;),w=window,loaded;s.onload=s.onreadystatechange=function(){if((s.readyState&amp;&amp;!(/^c|loade/.test(s.readyState)))||loaded){return}s.onload=s.onreadystatechange=null;loaded=1;latest=w.Keen;if(prev){w.Keen=prev}else{try{delete w.Keen}catch(e){w.Keen=void 0}}ctx[name]=latest;ctx[name].ready(fn)};s.async=1;s.src=path;h.appendChild(s)}}
+  }(&apos;ProdPerfectKeen&apos;,&apos;https://blazemeter.trackinglibrary.prodperfect.com/keen-tracking.min.js&apos;,this);
+
+  ProdPerfectKeen.ready(function () {
+    var client = new ProdPerfectKeen({
+      projectId: &quot;lXviifSA1NskA4wsG9N6WoWg&quot;,
+      writeKey: &quot;8RWMCGFX4X0IRY1GHWDM3HM5WDSJF9LP62BSDULOL3XK7WAIFGDB7EU526O1A0UPLH1S8SJP320LUXJKCHLJX1822GU1KFE80CNW6PXVZ83IOO6LJ731EN164IFVUFMC8DOGYP2MXHN47WGVB192F2PTQRQXCF95OJWAKGOH9S69DZAI5OPJW8QSPDE6LQQ9&quot;,
+      requestType: &quot;beacon&quot;,
+      host: &quot;blazemeter.datapipe.prodperfect.com/v1&quot;,
+    });
+    client.extendEvents({
+      visitor: {
+        user_id: null,
+      },
+    });
+
+    var options = {
+      ignoreDisabledFormFields: false,
+      recordClicks: true,
+      recordFormSubmits: true,
+      recordInputChanges: true,
+      recordPageViews: true,
+      recordPageUnloads: true,
+      recordScrollState: true,
+    };
+    client.initAutoTracking(options);
+  });
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">_token=&amp;inputName=Ajith&amp;address=pkstreet&amp;city=salem&amp;state=tamilnadu&amp;zipCode=636013&amp;cardType=dinersclub&amp;creditCardNumber=9123456789&amp;creditCardMonth=11&amp;creditCardYear=2017&amp;nameOnCard=john+smith</queryString>
+  <java.net.URL>https://blazedemo.com/confirmation.php</java.net.URL>
+</httpSample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="www.google.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT www.google.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazemeter.trackinglibrary.prodperfect.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazemeter.trackinglibrary.prodperfect.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="blazedemo.com:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sby="0" sc="1" ec="1" ng="0" na="0" hn="L-INE-BTMWM93">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT blazedemo.com:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+
+</testResults>
